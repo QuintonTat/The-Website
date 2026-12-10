@@ -1,0 +1,43 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0d0d0d;
+  padding: 0.5rem;
+  user-select:  none;
+  overflow: hidden;
+}
+
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;   /* new: the box fills the screen height */
+  color: #00ff41;
+  font-family: "Courier New", monospace;
+  font-size: 17px;
+}
+
+p {
+  margin: 0;
+  color: #00ff41;
+  font-family: "Courier New", monospace;
+  font-size: 17px;
+  margin-bottom: 1rem;
+}
+
+input {
+  background: none;
+  border: none;
+  outline: none;
+  color: inherit;
+  font: inherit;
+}
+
+.indent {
+  margin-left: 2rem;
+}
+
+.hidden {
+  display: none;
+}
