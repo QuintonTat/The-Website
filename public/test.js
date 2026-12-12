@@ -15,18 +15,22 @@ cipherBox.addEventListener("input", () =>{
             showRow("caesar");
             hideRow("vigenere")
             hideRow("de");
+             hideRow("pc")
     } else if (choice === "vigenere"){
             showRow("vigenere");
             hideRow("caesar");
             hideRow("de");
+             hideRow("pc")
     } else if (choice === "rail"){
             showRow("de");
              hideRow("caesar");
             hideRow("vigenere");
+             hideRow("pc")
     } else{
              hideRow("caesar");
             hideRow("vigenere");
             hideRow("de");
+            hideRow("pc")
     }
 });
 
