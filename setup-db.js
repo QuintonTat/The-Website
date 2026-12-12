@@ -17,12 +17,24 @@ const insert = db.prepare(
 );
 
 insert.run("Caesar Cipher", "Substitution", "Easy",
-  "Shifts every letter a fixed number of places along the alphabet.");
-// add one insert.run(...) per cipher below this line
+  "A Caesar cipher is one of the simplest and most" +
+  " widely known encryption techniques used in cryptography."+
+  " It is a type of substitution cipher in which each letter in the" +
+  "plaintext is replaced by a letter some fixed number of positions along the alphabet.");
 
 insert.run("Rail Fence Cipher", "Transposition", "Medium", 
-"Writes the text in a zigzag across several rows, then reads it row by row.");
+"In the rail fence cipher, the plaintext is written"+
+" downwards diagonally on successive rails of an"+
+" imaginary fence, then moving up when the bottom rail"+
+" is reached, down again when the top rail is reached,"+
+" and so on until the whole plaintext is written out. The"+
+" ciphertext is then read off in rows..");
 
 insert.run("Vigenere Cipher", "Polyalphabetic", "Medium",
-  "Encrypts text by shifting each letter by a varying amount set by a keyword.");
+ "The Vigenère cipher is a method of encrypting"+
+ " alphabetic text where each letter of the plaintext"+
+ " is encoded with a different Caesar cipher, whose"+
+ " increment is determined by the corresponding letter"+
+ " of another text, the key. In a Caesar cipher, each letter"+
+ " of the alphabet is shifted along some number of places.");
 console.table(db.prepare("SELECT * FROM ciphers").all());
