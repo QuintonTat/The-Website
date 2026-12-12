@@ -27,18 +27,46 @@
         <div class = "page">
 
                 <p class="sec">> welcome. this is the SALAD terminal</p>
-                <p>Ciphers are a system or algorithm used to turn readable text into  a secret, scramed form and back  <p>
-                <p>In the CAESAR terminal text can be encrypted or decrupted</p>
+                <p>Ciphers are a system or algorithm used to turn readable text into  a secret, scramed form and back  </p>
+                <p>In the SALAD terminal text can be encrypted or decrypted</p>
                 
                 <hr>
                 
-                <p class="sec" id="cipher">Cipher (Caesar, Vignere, Rail):  <input type ="text"></p>
-                <div class="hidden" id ="caesar"><p class="sec" >Shift by: <input type ="number"></p></div>
-                <div class ="hidden" id ="Vignere"><p class="sec" >Keyword: <input type ="text"></p></div>
-                <p class="sec">Decrypt/Encrypt: <input type ="text"></p>
-                <p class="sec">Plain/Cipher Text: <input type ="text"></p>
+                        <p class="sec">
+                        Cipher (Caesar, Vigenere, Rail):
+                        <input id="cipher" type="text" spellcheck="false">
+                        </p>
+
+                        <div class="hidden" id="caesar">
+                        <p class="sec">
+                                <span class="typewriter" style="--n:9">Shift by:</span>
+                                <input type="number">
+                        </p>
+                        </div>
+
+                        <div class="hidden" id="vigenere">
+                        <p class="sec">
+                                <span class="typewriter" style="--n:8">Keyword:</span>
+                                <input type="text" spellcheck="false">
+                        </p>
+                        </div>
+
+                        <div class="hidden" id="de">
+                        <p class="sec">
+                                <span class="typewriter" style="--n:16">Decrypt/Encrypt:</span>
+                                <input id="mode" type="text">
+                        </p>
+                        </div>
+
+                        <div class="hidden" id="pc">
+                        <p class="sec">
+                                <span class="typewriter" style="--n:18">Plain/Cipher Text:</span>
+                                <input id="text" type="text" autocomplete="off" spellcheck="false">
+                        </p>
+                        </div>
 
                 <hr>
+
         </div>
 
         <script src="test.js" defer></script>

@@ -19,6 +19,32 @@ p {
   color: #547e67;
 }
 
+/*animation*/
+.typewriter {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: bottom;
+  width: calc(var(--n) * 1ch);
+  animation: typing 1s steps(var(--n)) forwards;
+}
+
+@keyframes typing {
+  from { width: 0; }
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #547e67;
+    font: inherit;
+}
+
 /*test*/
 
 .navbar ul{
@@ -69,8 +95,13 @@ input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
+
 input[type="number"] {
   appearance: textfield;
+}
+
+.hidden{
+  display: none;
 }
 
 /*index.html*/
@@ -103,39 +134,6 @@ input[type="number"] {
 @media (max-width: 700px) {
   .split { flex-direction: column; }
   .right { height: 40vh; }
-}
-
-.heading{
-  display: flex;
-  align-items: center;
-  min-height: 30vh;   
-}
-
-.heading  div{
-  font-family: "Courier New", monospace;
-  overflow: hidden;
-  font-size: 1rem;
-  color: #00ff41;
-  white-space: nowrap;
-  border-right: 1px solid;
-  animation: typing 1.5s steps(22) forwards,
-  blink 1s step-end infinite;
-}
-
-@keyframes typing{
-  from{
-    width:0;
-  }
-
-  to{
-    width: 23ch;
-  }
-}
-
-@keyframes blink{
-  50%{
-    border-color: transparent;
-  }
 }
 
 .button {
