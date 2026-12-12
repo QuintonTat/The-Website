@@ -8,43 +8,41 @@
         <title>CaesarSalad</title>
         <link rel="stylesheet" href="style.css">
 
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 </head>
 
 <body>
+        
+                <nav class="navbar">
+                        <ul>
+                                <li><a href="">Main</a></li>
+                                <li><a href="">Test</a></li>
+                                <li><a href="">Catelogue</a></li>
+                                 <li><a href="">Puzzles</a></li>
+                        </ul>
+                </nav>
 
         <div class = "page">
 
+                <p class="sec">> welcome. this is the SALAD terminal</p>
+                <p>Ciphers are a system or algorithm used to turn readable text into  a secret, scramed form and back  <p>
+                <p>In the CAESAR terminal text can be encrypted or decrupted</p>
+                
+                <hr>
+                
+                <p class="sec" id="cipher">Cipher (Caesar, Vignere, Rail):  <input type ="text"></p>
+                <div class="hidden" id ="caesar"><p class="sec" >Shift by: <input type ="number"></p></div>
+                <div class ="hidden" id ="Vignere"><p class="sec" >Keyword: <input type ="text"></p></div>
+                <p class="sec">Decrypt/Encrypt: <input type ="text"></p>
+                <p class="sec">Plain/Cipher Text: <input type ="text"></p>
 
+                <hr>
         </div>
 
-        <script src="script.js" defer></script>
+        <script src="test.js" defer></script>
 
-        <p>C:\Users\eggnog> color a</p>
-        <p>C:\Users\eggnog> click enter to begin <p>
-        <p>C:\Users\eggnog> node caesar_salad.js</p>
-
-        <div id="content" class="hidden">
-                <p> Welcome User to Project Caesar Salad:</p>
-
-                <p class="indent">Project Caesar Salad  is able to encrypt and 
-                        decrypt text via a Caesar Cipher, hence the name</p>
-                <p class="indent">A Caesar Cipher is a simple substitution cipher 
-                        that encrypts text by shifting each letter a fixed number of 
-                        positions along the alphabet</p>
-                <p class="indent">Note: there are only 26 possible combinations</p>
-
-                <p class="indent"> Encrypt/Decrypt</p>
-                <p >C:\Users\eggnog> <input type="text"></p>
-
-                <p class="indent"> Enter shift (number 1-25 or a letter A-Z):</p>
-                <p >C:\Users\eggnog> <input type="text"></p>
-
-                <p class="indent"> Plain/Cipher text shift:</p>
-                <p >C:\Users\eggnog> <input type="text"></p>
-
-                <p id="ciphered" >C:\Users\eggnog> Cipher/Plain text</p>
-        </div>
-        
 </body>
 
 </html>

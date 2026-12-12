@@ -20,8 +20,8 @@ insert.run("Caesar Cipher", "Substitution", "Easy",
   "Shifts every letter a fixed number of places along the alphabet.");
 // add one insert.run(...) per cipher below this line
 
-insert.run("ROT13", "Substitution", "Easy", 
-  "Shifts every letter exactly 13 places, so applying it twice restores the text.");
+insert.run("Rail Fence Cipher", "Transposition", "Medium", 
+"Writes the text in a zigzag across several rows, then reads it row by row.");
 
 insert.run("Vigenere Cipher", "Polyalphabetic", "Medium",
   "Encrypts text by shifting each letter by a varying amount set by a keyword.");
