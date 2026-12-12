@@ -116,3 +116,41 @@ input[type="number"] {
 .title img {
   margin-top: -200px;   
 }
+
+/*puzzle*/
+.color{
+  margin: 0;
+  color: #689c78;
+  font-family: "Jetbrains",  monospace;
+  font-size: 17px;
+  margin-bottom: 1rem;
+}
+
+.cipher {
+    cursor: pointer;
+    user-select: text;
+}
+
+.cipher:hover {
+    color: #a0e8b5;
+}
+
+.puzzle {
+    margin-bottom: 40px;
+}
+
+.puzzle-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.puzzle-text {
+    flex: 1;
+}
+
+.puzzle-content img {
+    width: 200px;
+    height: auto;
+}
