@@ -3,6 +3,7 @@ body {
   margin: 0;
   height: 100%;
   background: #0d0d0d;
+  color: #689c78;
   user-select:  none;
   overflow: hidden;
   font-family: "Space Mono", monospace;

@@ -7,7 +7,7 @@ function makeRow(item){
  const info = document.createElement("div")
  info.className = "info"
 
- const title = document.createElement("h2")
+ const title = document.createElement("p")
  title.textContent = item.name
 
  const tags = document.createElement("p")
