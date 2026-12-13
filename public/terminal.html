@@ -40,7 +40,7 @@
                         <div class="hidden" id="caesar">
                         <p class="sec">
                                 <span class="typewriter" style="--n:9">Shift by:</span>
-                                <input type="number">
+                                <input id ="shift" type="number">
                         </p>
                         </div>
 
@@ -51,11 +51,18 @@
                         </p>
                         </div>
 
+                        <div class="hidden" id="railrow">
+                                <p class="sec">
+                                        <span class="typewriter" style="--n:6">Rails:</span>
+                                        <input id="rails" type="text" inputmode="numeric" maxlength="2" spellcheck="false">
+                                </p>
+                        </div>
+
                         <div class="hidden" id="de">
-                        <p class="sec">
-                                <span class="typewriter" style="--n:16">Decrypt/Encrypt:</span>
-                                <input id="mode" type="text">
-                        </p>
+                                <p class="sec">
+                                        <span class="typewriter" style="--n:16">Decrypt/Encrypt:</span>
+                                        <input id="mode" type="text">
+                                </p>
                         </div>
 
                         <div class="hidden" id="pc">
@@ -66,12 +73,14 @@
                         </div>
 
                 <hr>
-
+                        <p>> results.</p>
+                        <p class="sec" id="out"></p>
                         
 
         </div>
 
         <script src="terminal.js" defer></script>
+        <script src="cipher.js" defer></script>
 
 </body>
 
