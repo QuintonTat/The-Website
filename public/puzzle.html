@@ -13,7 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body class="scroll">
 
     <nav class="navbar">
         <ul>
@@ -55,7 +55,7 @@
                             <p>Find out whats he going on about.</p>
                         </div>
 
-                        <img src="/public/images/frog.png" alt="King Frog" class="puzzle-image">
+                        <img src="images/frog.png" alt="King Frog" class="puzzle-image">
 
                     </div>
                 </li>
@@ -65,13 +65,64 @@
                 <li class="puzzlet">
                     <div class="puzzle-content">
                         <div class="puzzle-text">
-                                <strong></strong>
+                                <strong>Postman Snail:</strong>
                                 
                                 <p>
-                               
+                                    <br>The village snail is famous for delivering messages.
+                                    <br>Unfortunately, it delivers them very, very slowly.
+                                    <br>By the time the latest note arrived, the ink had nearly faded away.
+                                    <br>All that remains is:
                                 </p>
+
+                                <p class="cipher-container">
+                                    <em>
+                                        <span class="cipher" onclick="copyCipher(this)">
+                                            Lnrrrj kqnjx ws
+                                        </span>
+                                    </em>
+                                </p>
+
+                                <p>The snail insists the message still makes perfect sense. Untangle it before the next delivery arrives.</p>
+
                         </div>
+                            <img src="images/snail.png" alt="Snail" class="puzzle-image">
                     </div>
+                </li>
+                
+                <hr class="puzzle-divider">
+
+                <li class="puzzlet">
+                        <div class="puzzle-content">
+
+                            <div class="puzzle-text">
+                                <strong>Jellyfish 3108:</strong>
+
+                                <p>
+                                    <ul>
+                                        <li>No brain.</li>
+                                        <li>No bones.</li>
+                                        <li>No voice.</li>
+                                    </ul>
+                                        <br>Yet it keeps counting: VIII VIII VIII
+                                         <br> The divers found only one transmission:
+                                </p>
+
+                                <p class="cipher-container">
+                                    <em>
+                                        <span class="cipher" onclick="copyCipher(this)">
+                                            EWYI BOA GI RQMLMVL NB BPM LMOX
+                                        </span>
+                                    </em>
+                                </p>
+
+                                <p>The creature repeats the pattern endlessly. 
+                                    Perhaps it is trying to tell you something.
+                                </p>
+                            </div>
+
+                            <img src="images/jellyfish.png" alt="King Frog" class="puzzle-image">
+
+                        </div>
                 </li>
 
             </ol>

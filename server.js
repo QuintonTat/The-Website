@@ -1,3 +1,9 @@
+const images = {
+ "Caesar Cipher": "caesar.png",
+ "Rail Fence Cipher": "rail.png",
+ "Vigenere Cipher": "vig.png"
+};
+
 const express = require("express");
 const Database = require("better-sqlite3");
 
@@ -23,16 +29,28 @@ app.get("/api/ciphers", (req, res) => {
     params.push(difficulty);
   }
 
-  if (conditions.length > 0) {
-    sql += " WHERE " + conditions.join(" AND ");
-  }
+  if (conditions.length > 0){
+   sql += " WHERE " + conditions.join(" AND ");
+}
 
-  if (sort === "name") {
-    sql += " ORDER BY name";
-  }
+if (sort === "name"){
+   sql += " ORDER BY name";
+}
 
-  const rows = db.prepare(sql).all(...params);
-  res.json(rows);
+try{
+ const rows = db.prepare(sql).all(...params);
+
+ const list = rows.map(r => ({
+  ...r,
+  image: images[r.name] ? "/images/" + images[r.name] : ""
+ }));
+
+ res.json(list);
+}catch(err){
+ console.log(sql);
+ console.log(err.message);
+ res.status(500).json({ error: err.message });
+}
 });
 
 app.listen(3000, () => {

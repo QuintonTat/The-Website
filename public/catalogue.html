@@ -13,7 +13,7 @@
         <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body class="scroll">
         
                 <nav class="navbar">
                         <ul>
@@ -24,11 +24,35 @@
                         </ul>
                 </nav>
 
-        <div class = "page">
-                <div id = "top">
-                        <p>Caesar Cipher</p>
-                </div>
-        </div> 
+        <div class="page">
+                <p class="sec">
+                        >catalogue. list of ciphers
+                </p>
+                <button class="filter-btn" id="filterBtn">Filter</button>
+
+                        <div id="filters" class="hidden">
+                                <select id="category">
+                                        <option value="">All types</option>
+                                        <option>Substitution</option>
+                                        <option>Transposition</option>
+                                        <option>Polyalphabetic</option>
+                                </select>
+
+                                <select id="difficulty">
+                                        <option value="">All difficulties</option>
+                                        <option>Easy</option>
+                                        <option>Medium</option>
+                                        <option>Hard</option>
+                                </select>
+
+                                <select id="sort">
+                                        <option value="">Default order</option>
+                                        <option value="name">Name A-Z</option>
+                                </select>
+                        </div>
+
+                <div id="catalogue"></div>
+        </div>
 
         <script src="catalogue.js" defer></script>
 
